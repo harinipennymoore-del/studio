@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useState } from 'react';
@@ -54,7 +55,7 @@ export default function PlaybookPage() {
                 </CardContent>
               </Card>
             </DialogTrigger>
-            <DialogContent>
+            <DialogContent className="max-h-[90vh] overflow-y-auto">
               <DialogHeader>
                  <div className="flex items-center gap-4 mb-4">
                     <div className="p-3 rounded-lg bg-primary/10">
@@ -63,13 +64,15 @@ export default function PlaybookPage() {
                     <DialogTitle className="text-2xl font-bold">{entry.title}</DialogTitle>
                   </div>
               </DialogHeader>
-              <DialogDescription className="text-base">
-                Here are some strategies for {entry.title.toLowerCase()}:
+              <DialogDescription className="text-base mb-4">
+                Here are some gentle strategies for {entry.title.toLowerCase()}:
               </DialogDescription>
-              <ul className="space-y-2 list-disc list-inside text-muted-foreground">
-                  <li>Strategy one for this situation.</li>
-                  <li>Another helpful approach.</li>
-                  <li>A third calming technique.</li>
+              <ul className="space-y-4 list-disc list-inside text-muted-foreground">
+                  {entry.strategies.map((strategy, index) => (
+                    <li key={index} className="pl-2">
+                      <strong className="font-semibold text-foreground">{strategy.title}:</strong> {strategy.details}
+                    </li>
+                  ))}
               </ul>
             </DialogContent>
           </Dialog>
