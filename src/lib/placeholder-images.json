@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "humor-1",
+      "description": "A funny meme about toddler logic",
+      "imageUrl": "https://images.unsplash.com/photo-1623584973952-182bcb43b8ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmdW5ueSUyMGFuaW1hbHxlbnwwfHx8fDE3NTg4NzE1MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "funny animal"
+    },
+    {
+      "id": "humor-2",
+      "description": "A comic strip about bedtime battles",
+      "imageUrl": "https://images.unsplash.com/photo-1596921825946-d738194fac80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbGVlcGluZyUyMGNhdHxlbnwwfHx8fDE3NTg4NzE1MDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sleeping cat"
+    },
+    {
+      "id": "humor-3",
+      "description": "A quote about the chaos of parenting",
+      "imageUrl": "https://images.unsplash.com/photo-1464890100898-a385f744067f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtZXNzeSUyMHJvb218ZW58MHx8fHwxNzU4ODY0NDY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "messy room"
+    },
+    {
+      "id": "humor-4",
+      "description": "A meme on picky eaters",
+      "imageUrl": "https://images.unsplash.com/photo-1633306002639-c9d74c129347?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGlsZCUyMGVhdGluZ3xlbnwwfHx8fDE3NTg4NzE1MDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "child eating"
+    },
+    {
+      "id": "humor-5",
+      "description": "Funny dog wearing glasses",
+      "imageUrl": "https://images.unsplash.com/photo-1589652717406-1c69efaf1ff8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkb2clMjBnbGFzc2VzfGVufDB8fHx8MTc1ODg3MTUwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dog glasses"
+    },
+    {
+      "id": "humor-6",
+      "description": "A cat playing a piano",
+      "imageUrl": "https://images.unsplash.com/photo-1736703338741-1840b56f8b2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXQlMjBwaWFub3xlbnwwfHx8fDE3NTg4NzE1MDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cat piano"
+    }
+  ]
 }
