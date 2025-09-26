@@ -14,7 +14,7 @@ export default function AppLayout({
 }) {
   return (
     <SidebarProvider>
-      <div className="flex min-h-screen">
+      <div className="flex min-h-screen app-bg">
         <Sidebar variant="sidebar" collapsible="icon">
           <AppSidebar />
           <SidebarRail />
