@@ -16,7 +16,7 @@ export function EmergencyButton() {
   return (
     <Dialog>
       <DialogTrigger asChild>
-        <Card className="flex flex-col h-full transition-all duration-300 cursor-pointer hover:shadow-xl hover:-translate-y-1">
+        <Card className="flex flex-col h-full transition-all duration-300 cursor-pointer hover:shadow-xl hover:-translate-y-1 hover:border-primary">
           <CardHeader>
             <div className="flex items-start justify-between">
               <div>

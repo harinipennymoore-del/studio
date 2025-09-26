@@ -18,7 +18,7 @@ export default function PlaybookPage() {
 
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {playbookEntries.map((entry) => (
-          <Card key={entry.id} className="flex flex-col transition-all duration-300 cursor-pointer hover:shadow-lg hover:-translate-y-0.5">
+          <Card key={entry.id} className="flex flex-col transition-all duration-300 cursor-pointer hover:shadow-lg hover:-translate-y-1 hover:border-primary">
             <CardHeader className="flex-row items-center gap-4">
               <div className="p-3 rounded-lg bg-primary/10">
                 <entry.icon className="w-6 h-6 text-primary" />

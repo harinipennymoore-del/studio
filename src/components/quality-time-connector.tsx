@@ -22,11 +22,11 @@ export function QualityTimeConnector() {
   }, [])
 
   return (
-    <Card className="flex flex-col h-full bg-secondary/30">
+    <Card className="flex flex-col h-full bg-secondary/30 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 hover:border-accent">
       <CardHeader>
         <div className="flex items-start justify-between">
           <div>
-            <CardTitle className="text-2xl text-secondary-foreground font-headline">Quality Time Connector</CardTitle>
+            <CardTitle className="text-2xl text-accent-foreground font-headline">Quality Time Connector</CardTitle>
             <CardDescription className="mt-1">Simple, zero-prep activities</CardDescription>
           </div>
           <div className="p-3 rounded-full bg-accent/80">
